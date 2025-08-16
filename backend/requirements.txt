@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn
+httpx
+pydantic
+python-dotenv
+spotipy
+google-api-python-client
+python-jose
+requests
+supabase
+aiofiles
+PyJWT
